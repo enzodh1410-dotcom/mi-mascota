@@ -1,4 +1,4 @@
-# Mi Mascota
+# Mi Compi Pet
 
 App para gestionar el día a día de tu mascota: calendario, rutinas, vacunas, veterinario y comidas.
 

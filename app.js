@@ -1,8 +1,8 @@
-/* Mi Mascota para iPhone — versión 1.0
+/* Mi Compi Pet para iPhone — versión 1.0
    Creado por Enzo Dominguez */
 'use strict';
 
-const APP = { nombre: 'Mi Mascota', version: '1.0', creador: 'Enzo Dominguez' };
+const APP = { nombre: 'Mi Compi Pet', version: '1.1', creador: 'Enzo Dominguez' };
 const CLAVE = 'mimascota-datos-v1';
 
 /* ---------- Datos ---------- */
@@ -186,7 +186,7 @@ function filaCita(c, conBoton = true) {
 }
 
 function vistaHoy() {
-  if (!db.mascotas.length) return `<div class="tarjeta vacio"><div class="grande">🐾</div><b>¡Bienvenido a Mi Mascota!</b>
+  if (!db.mascotas.length) return `<div class="tarjeta vacio"><div class="grande">🐾</div><b>¡Bienvenido a Mi Compi Pet!</b>
     <p>Empieza creando la ficha de tu mascota.</p><button class="boton" data-a="irMascotas">Añadir mi mascota</button></div>
     <div class="creditos">${APP.nombre} ${APP.version} · Creado por ${APP.creador}</div>`;
   const h = hoyStr();
@@ -685,13 +685,13 @@ function abrirAjustes() {
     h.querySelector('#probar').onclick = () => {
       if (nativa()) return aNativa({ accion: 'probar' });
       if (!('Notification' in window) || Notification.permission !== 'granted') return aviso('Primero pulsa “Permitir avisos”');
-      notificar('🐾 Mi Mascota', 'Así se verán tus avisos');
+      notificar('🐾 Mi Compi Pet', 'Así se verán tus avisos');
     };
     h.querySelector('#ics').onclick = () => {
       if (!db.citas.length && !db.rutinas.length && !db.mascotas.some(m => m.nacimiento)) return aviso('Aún no hay nada que añadir');
-      compartirArchivo('MiMascota-calendario.ics', crearICS(), 'text/calendar');
+      compartirArchivo('MiCompiPet-calendario.ics', crearICS(), 'text/calendar');
     };
-    h.querySelector('#exportar').onclick = () => compartirArchivo(`MiMascota-copia-${hoyStr()}.json`, JSON.stringify(Object.assign({ app: APP.nombre, creador: APP.creador, fechaCopia: new Date().toISOString() }, db)), 'application/json');
+    h.querySelector('#exportar').onclick = () => compartirArchivo(`MiCompiPet-copia-${hoyStr()}.json`, JSON.stringify(Object.assign({ app: APP.nombre, creador: APP.creador, fechaCopia: new Date().toISOString() }, db)), 'application/json');
     h.querySelector('#importar').onclick = () => $('#archivo-copia').click();
     h.querySelector('#borrartodo').onclick = () => {
       if (!confirm('¿Seguro? Se borrarán TODAS las mascotas y sus datos.')) return;

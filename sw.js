@@ -1,5 +1,5 @@
-/* Mi Mascota · Creado por Enzo Dominguez — funciona sin conexión */
-const CACHE = 'mimascota-v1';
+/* Mi Compi Pet · Creado por Enzo Dominguez — funciona sin conexión */
+const CACHE = 'micompipet-v2';
 const ARCHIVOS = ['./', './index.html', './app.css', './app.js', './manifest.webmanifest', './iconos/icono-180.png', './iconos/icono-192.png', './iconos/icono-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== CACHE).map(x => caches.delete(x))))); self.clients.claim(); });
