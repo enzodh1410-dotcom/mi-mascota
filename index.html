@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="author" content="Enzo Dominguez">
+<meta name="description" content="Mi Mascota: el día a día de tu mascota. Creado por Enzo Dominguez.">
+<meta name="theme-color" content="#fdf6ef">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mi Mascota">
+<link rel="apple-touch-icon" href="iconos/icono-180.png">
+<link rel="icon" href="iconos/icono-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="app.css">
+<title>Mi Mascota</title>
+</head>
+<body>
+<div id="bienvenida">
+  <div class="bienvenida-logo">🐾</div>
+  <h1>Mi Mascota</h1>
+  <p>Creado por Enzo Dominguez</p>
+</div>
+
+<header class="cabecera">
+  <h1 id="titulo">Hoy</h1>
+  <button class="btn-icono" id="btn-ajustes" aria-label="Ajustes">⚙️</button>
+</header>
+
+<div id="filtro" class="filtro"></div>
+
+<main id="pantalla"></main>
+
+<button id="fab" class="fab" aria-label="Añadir">＋</button>
+
+<nav class="pestanas">
+  <button data-p="hoy" class="activa"><span>🏠</span>Hoy</button>
+  <button data-p="calendario"><span>📅</span>Calendario</button>
+  <button data-p="rutinas"><span>🍖</span>Rutinas</button>
+  <button data-p="salud"><span>💉</span>Salud</button>
+  <button data-p="mascotas"><span>🐶</span>Mascotas</button>
+</nav>
+
+<div id="hoja-fondo" class="hoja-fondo"></div>
+<section id="hoja" class="hoja" role="dialog"></section>
+<div id="aviso" class="aviso-flotante"></div>
+<input type="file" id="archivo-copia" accept="application/json,.json,.txt" hidden>
+
+<script src="app.js"></script>
+</body>
+</html>
