@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500" font-family="'Courier New', monospace">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#2f5d8a" stroke-width="0.6"/>
+    </pattern>
+    <marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7">
+      <circle cx="5" cy="5" r="4" fill="#ffd166"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="1500" fill="#173a5e"/>
+  <rect width="1200" height="1500" fill="url(#grid)" opacity="0.5"/>
+  <rect x="20" y="20" width="1160" height="1460" fill="none" stroke="#cfe3f7" stroke-width="2"/>
+  <rect x="30" y="30" width="1140" height="1440" fill="none" stroke="#cfe3f7" stroke-width="0.8"/>
+
+  <!-- Título -->
+  <text x="600" y="110" text-anchor="middle" fill="#ffffff" font-size="54" font-weight="bold" letter-spacing="6">ANATOMÍA DE UNA ECUACIÓN</text>
+  <text x="600" y="150" text-anchor="middle" fill="#9cc3e6" font-size="20" letter-spacing="3">LÁMINA Nº 1 · ECUACIÓN DE PRIMER GRADO · VISTA DISECCIONADA</text>
+  <line x1="120" y1="175" x2="1080" y2="175" stroke="#cfe3f7" stroke-width="1"/>
+
+  <!-- Etiquetas superiores -->
+  <g fill="#ffd166" font-size="20" font-weight="bold">
+    <text x="120" y="250">A · COEFICIENTE</text>
+    <text x="120" y="275" fill="#cfe3f7" font-size="15" font-weight="normal">número que multiplica a la x</text>
+    <text x="420" y="250">B · INCÓGNITA</text>
+    <text x="420" y="275" fill="#cfe3f7" font-size="15" font-weight="normal">el valor desconocido</text>
+    <text x="790" y="250">C · TÉRMINO CON x</text>
+    <text x="790" y="275" fill="#cfe3f7" font-size="15" font-weight="normal">aparece en ambos miembros</text>
+  </g>
+  <g stroke="#ffd166" stroke-width="1.6" fill="none" marker-end="url(#dot)">
+    <polyline points="200,285 200,345"/>
+    <polyline points="440,285 440,310 262,310 262,345"/>
+    <polyline points="870,285 870,310 770,310 770,345"/>
+  </g>
+
+  <!-- Ecuación -->
+  <g fill="#ffffff" font-size="96" font-weight="bold" text-anchor="middle">
+    <text x="200" y="430">3</text>
+    <text x="262" y="430" fill="#7fd4ff">x</text>
+    <text x="360" y="430">+</text>
+    <text x="450" y="430">5</text>
+    <text x="600" y="430" fill="#ffd166">=</text>
+    <text x="740" y="430">2</text>
+    <text x="802" y="430" fill="#7fd4ff">x</text>
+    <text x="900" y="430">+</text>
+    <text x="1010" y="430">12</text>
+  </g>
+
+  <!-- Llaves de miembros -->
+  <g stroke="#cfe3f7" stroke-width="2" fill="none">
+    <path d="M160 465 v15 h150 v12 v-12 h185 v-15"/>
+    <path d="M700 465 v15 h170 v12 v-12 h190 v-15"/>
+  </g>
+  <g fill="#cfe3f7" font-size="20" text-anchor="middle" font-weight="bold">
+    <text x="310" y="520">PRIMER MIEMBRO</text>
+    <text x="870" y="520">SEGUNDO MIEMBRO</text>
+  </g>
+
+  <!-- Etiquetas inferiores -->
+  <g stroke="#ffd166" stroke-width="1.6" fill="none" marker-end="url(#dot)">
+    <polyline points="450,575 450,445"/>
+    <polyline points="600,575 600,445"/>
+  </g>
+  <g fill="#ffd166" font-size="20" font-weight="bold" text-anchor="middle">
+    <text x="420" y="600">D · TÉRMINO INDEPENDIENTE</text>
+    <text x="420" y="622" fill="#cfe3f7" font-size="15" font-weight="normal">número sin x</text>
+    <text x="760" y="600">E · SIGNO IGUAL</text>
+    <text x="760" y="622" fill="#cfe3f7" font-size="15" font-weight="normal">la balanza: ambos lados pesan lo mismo</text>
+  </g>
+
+  <line x1="120" y1="665" x2="1080" y2="665" stroke="#cfe3f7" stroke-width="1" stroke-dasharray="8 6"/>
+  <text x="600" y="710" text-anchor="middle" fill="#ffffff" font-size="30" font-weight="bold" letter-spacing="4">DISECCIÓN DE LA RESOLUCIÓN</text>
+
+  <!-- Pasos -->
+  <g font-size="20">
+    <g transform="translate(100,745)">
+      <rect width="1000" height="160" fill="#1e4a75" stroke="#cfe3f7" stroke-width="1.5"/>
+      <circle cx="55" cy="80" r="32" fill="none" stroke="#ffd166" stroke-width="2.5"/>
+      <text x="55" y="92" text-anchor="middle" fill="#ffd166" font-size="34" font-weight="bold">1</text>
+      <text x="115" y="45" fill="#ffd166" font-weight="bold">AGRUPAR: las x a un lado, los números al otro</text>
+      <text x="115" y="75" fill="#cfe3f7" font-size="16">Lo que pasa al otro lado cambia de signo (+5 → −5, +2x → −2x)</text>
+      <text x="115" y="130" fill="#ffffff" font-size="40" font-weight="bold">3x − 2x = 12 − 5</text>
+    </g>
+    <g transform="translate(100,925)">
+      <rect width="1000" height="160" fill="#1e4a75" stroke="#cfe3f7" stroke-width="1.5"/>
+      <circle cx="55" cy="80" r="32" fill="none" stroke="#ffd166" stroke-width="2.5"/>
+      <text x="55" y="92" text-anchor="middle" fill="#ffd166" font-size="34" font-weight="bold">2</text>
+      <text x="115" y="45" fill="#ffd166" font-weight="bold">REDUCIR: operar cada miembro</text>
+      <text x="115" y="75" fill="#cfe3f7" font-size="16">3x − 2x = 1x  ·  12 − 5 = 7</text>
+      <text x="115" y="130" fill="#ffffff" font-size="40" font-weight="bold">1x = 7</text>
+    </g>
+    <g transform="translate(100,1105)">
+      <rect width="1000" height="160" fill="#1e4a75" stroke="#cfe3f7" stroke-width="1.5"/>
+      <circle cx="55" cy="80" r="32" fill="none" stroke="#ffd166" stroke-width="2.5"/>
+      <text x="55" y="92" text-anchor="middle" fill="#ffd166" font-size="34" font-weight="bold">3</text>
+      <text x="115" y="45" fill="#ffd166" font-weight="bold">DESPEJAR: dejar la x sola</text>
+      <text x="115" y="75" fill="#cfe3f7" font-size="16">El coeficiente que multiplica pasa dividiendo: x = 7 ÷ 1</text>
+      <text x="115" y="130" fill="#7fd4ff" font-size="40" font-weight="bold">x = 7</text>
+    </g>
+    <g transform="translate(100,1285)">
+      <rect width="1000" height="160" fill="#1e4a75" stroke="#ffd166" stroke-width="2"/>
+      <circle cx="55" cy="80" r="32" fill="none" stroke="#ffd166" stroke-width="2.5"/>
+      <text x="55" y="92" text-anchor="middle" fill="#ffd166" font-size="34" font-weight="bold">4</text>
+      <text x="115" y="45" fill="#ffd166" font-weight="bold">COMPROBAR: sustituir x = 7 en la ecuación original</text>
+      <text x="115" y="75" fill="#cfe3f7" font-size="16">Si los dos miembros dan lo mismo, la solución es correcta</text>
+      <text x="115" y="130" fill="#ffffff" font-size="34" font-weight="bold">3·7 + 5 = 26   ·   2·7 + 12 = 26  <tspan fill="#7dffa8">✓</tspan></text>
+    </g>
+  </g>
+</svg>
